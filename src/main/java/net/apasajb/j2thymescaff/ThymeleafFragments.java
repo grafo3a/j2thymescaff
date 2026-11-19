@@ -12,7 +12,11 @@ public class ThymeleafFragments {
 	 * @param texteLabel
 	 * @return
 	 */
+<<<<<<< HEAD
 	public String getLabel(String elementFor, String texteLabel) {
+=======
+	public String ecrireLabel(String elementFor, String texteLabel) {
+>>>>>>> 21c08b86d14f49bd99620cf68976849469bbe8ad
 		return "<label for='" + elementFor + "'><i>" + texteLabel + "</i></label>";
 	}
 }
