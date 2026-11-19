@@ -6,7 +6,13 @@ package net.apasajb.j2thymescaff;
  */
 public class ThymeleafFragments {
 	
-	public String ecrireLabel(String elementFor, String texteLabel) {
+	/**
+	 * Returns an html label as a string.
+	 * @param elementFor
+	 * @param texteLabel
+	 * @return
+	 */
+	public String getLabel(String elementFor, String texteLabel) {
 		return "<label for='" + elementFor + "'><i>" + texteLabel + "</i></label>";
 	}
 }
