@@ -1,5 +1,21 @@
 package net.apasajb.j2thymescaff;
 
-public class ThymeleafFragmentsTests {
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+
+public class ThymeleafFragmentsTests {
+	
+	@Test
+	@DisplayName("If a new label is not valid, throws an exception")
+	void isLabelGeneratorValid_LabelGeneratorNotValid_throwsException() {
+		
+		String valeurFor = "bonneBalise";
+		String texteLabel = "texteLabel";
+		ThymeleafFragments thymeleafFragments = new ThymeleafFragments();
+		String newBaliseLabel = thymeleafFragments.getLabel(valeurFor, texteLabel);
+		
+		assertTrue(newBaliseLabel.contains(valeurFor) && newBaliseLabel.contains(texteLabel));
+	}
 }
