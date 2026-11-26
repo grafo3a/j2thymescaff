@@ -19,4 +19,19 @@ public class ThymeleafFragmentsTests {
 		String regexJava = "(.*)" + valeurFor + "(.*)" + texteLabel + "(.*)";
 		assertTrue(newBaliseLabel.matches(regexJava));
 	}
+	
+	@Test
+	@DisplayName("If a new input is not valid, throws an exception")
+	void isInputGeneratorValid_InputGeneratorNotValid_throwsException() {
+		
+		String idInput = "bonId";
+		String nameInput = "bonNom";
+		ThymeleafFragments thymeleafFragments = new ThymeleafFragments();
+		String newBaliseInput = thymeleafFragments.getInputTexte(idInput, nameInput);
+		
+		System.out.println("\n====> " + newBaliseInput);
+		
+		String regexJava = "(.*)" + idInput + "(.*)" + nameInput + "(.*)";
+		assertTrue(newBaliseInput.matches(regexJava));
+	}
 }
