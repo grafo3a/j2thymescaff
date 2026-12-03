@@ -16,6 +16,12 @@ public class ThymeleafFragments {
 		return "<label for='" + elementFor + "'><i>" + texteLabel + "</i></label>";
 	}
 	
+	/**
+	 * Returns an html input tag as a string.
+	 * @param idInput
+	 * @param nameInput
+	 * @return
+	 */
 	public String getTextInput(String idInput, String nameInput) {
 		return "<input type=\"text\" id=\"" + idInput + "\" name=\"" + nameInput + "\" class=\"\" required />";
 	}
