@@ -27,7 +27,7 @@ public class ThymeleafFragmentsTests {
 		String idInput = "bonId";
 		String nameInput = "bonNom";
 		ThymeleafFragments thymeleafFragments = new ThymeleafFragments();
-		String newBaliseInput = thymeleafFragments.getInputTexte(idInput, nameInput);
+		String newBaliseInput = thymeleafFragments.getTextInput(idInput, nameInput);
 		
 		System.out.println("\n====> " + newBaliseInput);
 		
