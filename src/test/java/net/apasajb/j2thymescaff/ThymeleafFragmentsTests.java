@@ -14,7 +14,7 @@ public class ThymeleafFragmentsTests {
 		String valeurFor = "bonneBalise";
 		String texteLabel = "texteLabel";
 		ThymeleafFragments thymeleafFragments = new ThymeleafFragments();
-		String newBaliseLabel = thymeleafFragments.getLabel(valeurFor, texteLabel);
+		String newBaliseLabel = thymeleafFragments.getBaliseLabel(valeurFor, texteLabel);
 		
 		String regexJava = "(.*)" + valeurFor + "(.*)" + texteLabel + "(.*)";
 		assertTrue(newBaliseLabel.matches(regexJava));
