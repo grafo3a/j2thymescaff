@@ -22,7 +22,7 @@ public class ThymeleafFragments {
 	 * @param nameInput
 	 * @return
 	 */
-	public String getTextInput(String idInput, String nameInput) {
+	public String getBaliseTextInputForm(String idInput, String nameInput) {
 		return "<input type=\"text\" id=\"" + idInput + "\" name=\"" + nameInput + "\" class=\"\" required />";
 	}
 }
