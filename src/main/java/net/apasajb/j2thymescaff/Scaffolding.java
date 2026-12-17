@@ -14,8 +14,6 @@ public class Scaffolding {
 		
 		String listeAttributs = this.getListeAttributs();
 		Logger.info(listeAttributs);
-		
-		Logger.info("\n==== Fin Execution de l'outil J2thymescaff");
 	}
 	
 	

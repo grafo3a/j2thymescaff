@@ -11,6 +11,8 @@ public class J2thymescaffLauncher {
 		
 		Scaffolding scaffObject = new Scaffolding();
 		scaffObject.start();
+		
+		Logger.info("\n==== Fin Execution de l'outil J2thymescaff.");
 	}
 	
 	// This private constructor prevents instantiation
