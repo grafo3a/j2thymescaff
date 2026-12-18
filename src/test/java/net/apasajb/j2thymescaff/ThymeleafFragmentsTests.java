@@ -2,6 +2,9 @@ package net.apasajb.j2thymescaff;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
@@ -16,9 +19,16 @@ public class ThymeleafFragmentsTests {
 		ThymeleafFragments thymeleafFragments = new ThymeleafFragments();
 		String newBaliseLabel = thymeleafFragments.getBaliseLabel(valeurFor, texteLabel);
 		
-		String regexJava = "(.*)" + valeurFor + "(.*)" + texteLabel + "(.*)";
-		assertTrue(newBaliseLabel.matches(regexJava));
+		String regexJava = "^(.*)" + valeurFor + "(.*)" + texteLabel + "(.*)$";
+		Pattern pattern = Pattern.compile(regexJava, Pattern.CASE_INSENSITIVE);
+		Matcher matcher = pattern.matcher(newBaliseLabel);
+		boolean isPatternPresent = false;
+		isPatternPresent = matcher.find();
+		
+		assertTrue(isPatternPresent);
 	}
+	
+	
 	
 	@Test
 	@DisplayName("If a new input is not valid, throws an exception")
@@ -28,10 +38,8 @@ public class ThymeleafFragmentsTests {
 		String nameInput = "bonNom";
 		ThymeleafFragments thymeleafFragments = new ThymeleafFragments();
 		String newBaliseInput = thymeleafFragments.getBaliseTextInputForm(idInput, nameInput);
-		
-		System.out.println("\n====> " + newBaliseInput);
-		
 		String regexJava = "(.*)" + idInput + "(.*)" + nameInput + "(.*)";
+		
 		assertTrue(newBaliseInput.matches(regexJava));
 	}
 }
